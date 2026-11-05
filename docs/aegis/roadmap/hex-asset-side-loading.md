@@ -5,8 +5,8 @@ status: Planning
 funding_required: true
 index: 12
 previous:
-  url: hex-api-credential-security
-  title: Hex API Credential Security
+  url: hex-account-security
+  title: Hex Account Security
 next:
   url: sbom
   title: SBoM

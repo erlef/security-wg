@@ -3,13 +3,13 @@ title: Hex Account Security
 area: Supply Chain
 status: Planning
 funding_required: true
-index: 10
+index: 11
 previous:
   url: core-tooling-governance-audit
   title: Core Tooling Governance Audit
 next:
-  url: hex-api-credential-security
-  title: Hex API Credential Security
+  url: hex-asset-side-loading
+  title: Hex Asset Side-Loading
 ---
 
 ## Goals

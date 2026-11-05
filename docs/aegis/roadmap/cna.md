@@ -12,8 +12,8 @@ previous:
   url: elixir-openchain-compliance
   title: Elixir OpenChain Compliance
 next:
-  url: source-sbom
-  title: Source SBoM
+  url: hex-api-credential-security
+  title: Hex API Credential Security
 ---
 
 ## Goal

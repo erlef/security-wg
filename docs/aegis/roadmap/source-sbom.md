@@ -5,11 +5,11 @@ status: In Progress
 funding_required: true
 supporters:
   - To Be Announced
-index: 4
+index: 5
 progress: 75
 previous:
-  url: cna
-  title: Erlang Ecosystem Foundation CNA
+  url: hex-api-credential-security
+  title: Hex API Credential Security
 next:
   url: supply-chain-security-audit
   title: Supply Chain Security Audit

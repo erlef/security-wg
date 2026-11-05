@@ -3,7 +3,7 @@ title: Hex Build Provenance
 area: Supply Chain
 status: Planning
 funding_required: true
-index: 8
+index: 9
 previous:
   url: core-tooling-compliance
   title: Core Tooling Compliance

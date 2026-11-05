@@ -8,7 +8,7 @@ supporters:
   - Ericsson
   - Herrmann Ultraschall
   - Dashbit
-index: 7
+index: 8
 previous:
   url: hex-vulnerability-handling
   title: Hex Vulnerability Handling

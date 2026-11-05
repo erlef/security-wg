@@ -3,7 +3,7 @@ title: Core Tooling Governance Audit
 area: Governance
 status: Planning
 funding_required: false
-index: 9
+index: 10
 previous:
   url: hex-build-provenance
   title: Hex Build Provenance

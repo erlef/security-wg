@@ -1,15 +1,18 @@
 ---
 title: Hex API Credential Security
 area: Supply Chain
-status: Planning
-funding_required: true
-index: 11
+status: In Progress
+progress: 90
+funding_required: false
+supporters:
+  - Herrmann Ultraschall
+index: 4
 previous:
-  url: hex-account-security
-  title: Hex Account Security
+  url: cna
+  title: Erlang Ecosystem Foundation CNA
 next:
-  url: hex-asset-side-loading
-  title: Hex Asset Side-Loading
+  url: source-sbom
+  title: Source SBoM
 ---
 
 ## Goals
@@ -18,21 +21,26 @@ Provide Mechanisms to Secure API Credentials
 
 ## Impact
 
-By implementing trusted publishing for GitHub and GitLab, as well as introducing
-clearly prefixed API tokens that can be recognized by popular secret scanning
-tools, this milestone fortifies the integrity of package publication workflows
-on [Hex.pm](http://hex.pm/). These enhancements ensure that credentials remain
-secure, are readily detectable if accidentally exposed, and adhere to best
-practices outlined in the Principles for Package Repository Security.
-Ultimately, this tighter control and streamlined oversight of authorization
-mechanisms significantly reduces the risk of compromised accounts and
-unauthorized access, bolstering the trustworthiness of [Hex.pm](http://hex.pm/)’s
-ecosystem.
+By implementing workload identity (trusted publishing) for GitHub and GitLab,
+as well as introducing clearly prefixed API tokens that can be recognized by
+popular secret scanning tools, this milestone fortifies the integrity of package
+publication workflows on [Hex.pm](http://hex.pm/). These enhancements ensure
+that credentials remain secure, are readily detectable if accidentally exposed,
+and adhere to best practices outlined in the Principles for Package Repository
+Security. This tighter control and streamlined oversight of authorization
+mechanisms reduces the risk of compromised accounts and unauthorized access.
 
 ## Deliverables
 
-* [ ] Implement Trusted Publishing for at least GitHub and GitLab
+* [ ] Implement Workload Identity (Trusted Publishing)
+  * [X] GitHub
+  * [ ] GitLab
 * [X] API Tokens are prefixed and the prefix is registered with common secret scanners such as GitHub
+
+## Notes
+
+This milestone received considerable external open source contributions,
+in particular for the GitHub workload identity implementation.
 
 ## Relevant Standards
 
