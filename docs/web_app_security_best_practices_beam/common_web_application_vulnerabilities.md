@@ -262,6 +262,18 @@ browser it may be necessary to disable the origin check (`check_origin: false`).
 In that case make sure the connection authentication is based on a token passed
 through a query parameter rather than cookies.
 
+To verify the setting, try to connect with an origin you do not own:
+
+```bash
+websocat -H="Origin: https://example.com" wss://your-app.example/socket/websocket
+```
+
+When the check is active, Phoenix rejects the handshake with a 403 response. The
+test client has to send an `Origin` header: Phoenix skips the check when the
+header is missing, so a connection without one gets through either way. The
+[WebSocket security testing guide][voke:websocket_testing] covers this test, and
+how to check permissions on each message after the connection is open.
+
 See also [Session lifecycle and WebSocket connections](session_management_vulnerabilities#session-lifecycle-and-websocket-connections)
 
 ## SQL Injection
@@ -449,3 +461,4 @@ end
 [owasp:cheat_sheet_xsrf]: https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html
 [owasp:cheat_sheet_sqli]: https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html
 [owasp:top_10_access_control]: https://owasp.org/Top10/A01_2021-Broken_Access_Control/
+[voke:websocket_testing]: https://vokecyber.com/resources/websocket-security-testing-guide/
